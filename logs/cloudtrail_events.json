@@ -1,0 +1,47 @@
+{
+  "Records": [
+    {
+      "eventTime": "2026-12-29T03:59:00Z",
+      "eventSource": "https://amazonaws.com",
+      "eventName": "ListRoles",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "198.51.100.77",
+      "userIdentity": {
+        "type": "IAMUser",
+        "userName": "dev-intern",
+        "arn": "arn:aws:iam::123456789012:user/dev-intern"
+      }
+    },
+    {
+      "eventTime": "2026-12-29T03:59:00Z",
+      "eventSource": "https://amazonaws.com",
+      "eventName": "AssumeRole",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "198.51.100.77",
+      "userIdentity": {
+        "type": "IAMUser",
+        "userName": "dev-intern",
+        "arn": "arn:aws:iam::123456789012:user/dev-intern"
+      },
+      "requestParameters": {
+        "roleArn": "arn:aws:iam::123456789012:role/prod-admin-role",
+        "roleSessionName": "attacker-privesc-session"
+      }
+    },
+    {
+      "eventTime": "2026-12-29T03:59:00Z",
+      "eventSource": "https://amazonaws.com",
+      "eventName": "GetObject",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "198.51.100.77",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::123456789012:assumed-role/prod-admin-role/attacker-privesc-session"
+      },
+      "requestParameters": {
+        "bucketName": "corp-finance-secrets-lab",
+        "key": "fake_ssn_export.csv"
+      }
+    }
+  ]
+}

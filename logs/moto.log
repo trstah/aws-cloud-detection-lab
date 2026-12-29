@@ -1,0 +1,22 @@
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:4566
+[33mPress CTRL+C to quit[0m
+127.0.0.1 - - [28/Dec/2026 22:44:51] "POST / HTTP/1.1" 200 -
+127.0.0.1 - - [28/Dec/2026 22:47:01] "PUT /cloudtrail-logs-123456789012 HTTP/1.1" 200 -
+127.0.0.1 - - [28/Dec/2026 22:47:01] "POST / HTTP/1.1" 200 -
+127.0.0.1 - - [28/Dec/2026 22:47:01] "POST / HTTP/1.1" 200 -
+127.0.0.1 - - [28/Dec/2026 22:47:02] "PUT /corp-finance-secrets-lab HTTP/1.1" 200 -
+127.0.0.1 - - [28/Dec/2026 22:47:02] "PUT /corp-finance-secrets-lab/fake_ssn_export.csv HTTP/1.1" 200 -
+127.0.0.1 - - [28/Dec/2026 22:47:02] "POST / HTTP/1.1" 200 -
+127.0.0.1 - - [28/Dec/2026 22:47:02] "[33mPOST / HTTP/1.1[0m" 404 -
+127.0.0.1 - - [28/Dec/2026 22:50:14] "POST / HTTP/1.1" 200 -
+127.0.0.1 - - [28/Dec/2026 22:50:15] "[33mPOST / HTTP/1.1[0m" 404 -
+127.0.0.1 - - [28/Dec/2026 22:56:45] "POST / HTTP/1.1" 200 -
+127.0.0.1 - - [28/Dec/2026 22:56:46] "POST / HTTP/1.1" 200 -
+127.0.0.1 - - [28/Dec/2026 22:56:46] "POST / HTTP/1.1" 200 -
+127.0.0.1 - - [28/Dec/2026 22:58:59] "POST / HTTP/1.1" 200 -
+127.0.0.1 - - [28/Dec/2026 22:58:59] "POST / HTTP/1.1" 200 -
+127.0.0.1 - - [28/Dec/2026 22:59:00] "HEAD /corp-finance-secrets-lab/fake_ssn_export.csv HTTP/1.1" 200 -
+127.0.0.1 - - [28/Dec/2026 22:59:00] "GET /corp-finance-secrets-lab/fake_ssn_export.csv HTTP/1.1" 200 -
+127.0.0.1 - - [28/Dec/2026 23:07:01] "POST / HTTP/1.1" 200 -
+127.0.0.1 - - [28/Dec/2026 23:07:02] "POST / HTTP/1.1" 200 -
